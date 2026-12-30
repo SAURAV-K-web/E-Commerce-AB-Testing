@@ -93,6 +93,24 @@ An interactive dashboard was developed to analyze:
 - Experiment performance
 - Statistical conclusions
 
+
+An interactive two-page Power BI dashboard was developed to analyze the A/B testing experiment.
+
+### Dashboard Overview
+
+![Dashboard Overview](powerbi/dashboard_overview.jpg)
+
+### Experiment Analysis
+
+![Experiment Analysis](powerbi/dashboard_experiment_analysis.png)
+
+The dashboard provides insights into:
+- Total users and conversions
+- Control vs Treatment performance
+- Conversion rates
+- Relative conversion lift
+- Experiment performance and statistical conclusions
+
 ## 9. Machine Learning
 
 Two classification algorithms were explored:
